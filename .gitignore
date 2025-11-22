@@ -1,0 +1,57 @@
+# ===========================
+# Python cache & env
+# ===========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.env/
+
+# ===========================
+# IDE / OS junk
+# ===========================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ===========================
+# Logs
+# ===========================
+*.log
+
+# ===========================
+# Data files (keep only samples)
+# ===========================
+data/*.csv
+!data/sample_*.csv
+
+# ===========================
+# Model files (generated artifacts)
+# ===========================
+models/
+models_finetuned/
+*.pkl
+*.h5
+
+# Keep empty folders visible
+!models/.gitkeep
+!models_finetuned/.gitkeep
+
+# ===========================
+# Generated graphs / temp files
+# ===========================
+temp_graphs/
+trend_graphs/*
+trend_graphs_finetune/*
+
+# Allow only sample graphs
+!trend_graphs/sample_*.png
+!trend_graphs_finetune/sample_*.png
+
+# ===========================
+# System cache
+# ===========================
+.cache/
+*.tmp
